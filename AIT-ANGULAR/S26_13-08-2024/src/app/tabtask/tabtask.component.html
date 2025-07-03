@@ -1,0 +1,32 @@
+<div class="container mt-5">
+  <div class="row mt-5">
+    <div class="col-12">
+      <ul class="nav nav-tabs">
+        @for(tech1 of techdata;track tech;let i=$index){
+        <li class="nav-item">
+          <a
+            #anchor
+            (click)="techSelection(tech1)"
+            class="nav-link"
+            href="#"
+            [ngClass]="{ active: anchor.textContent === tech }"
+            >{{ tech1 }}</a
+          >
+        </li>
+        }
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-12">
+      @if(tech==="Angular"){
+      <app-angular></app-angular>
+      }@else if(tech==="React"){
+      <app-react></app-react>
+      }@else{
+      <app-node></app-node>
+      }
+    </div>
+  </div>
+</div>
