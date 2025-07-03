@@ -5,3 +5,4 @@ function getName() {
     return Names_1.username;
 }
 console.log(getName() + " ra bachaaaaaaaaa!!!!!");
+(0, Names_1.getUsername)();
